@@ -6,7 +6,8 @@ void meow(int n);
 int main(void)
 {
   {
-    meow(3);
+    int n = get_int("How many times do you want me to meow? ");
+    meow(n);
   }
 }
 
