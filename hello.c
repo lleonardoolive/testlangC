@@ -1,12 +1,14 @@
 #include <stdio.h>
 #include <cs50.h>
 
+void meow(void)
+{
+  printf("meow\n");
+}
 int main(void)
 {
-  int n;
-  do
+  for (int i = 0; i < 3; i++)
   {
-    n = get_int("Diga um número positivo: ");
+    meow();
   }
-    while (n < 0);
 }
