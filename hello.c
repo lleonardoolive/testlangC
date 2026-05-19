@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <cs50.h>
 
-void meow(int n);
+void meow(int times);
 
 int main(void)
 {
@@ -11,9 +11,9 @@ int main(void)
   }
 }
 
-void meow(int n)
+void meow(int times)
 {
-  for (int i = 0; i < n; i++)
+  for (int i = 0; i < times; i++)
   {
     printf("meow\n");
   }
